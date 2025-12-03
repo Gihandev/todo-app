@@ -1,0 +1,47 @@
+version: 2
+updates:
+  # Frontend (Create React App)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Asia/Colombo"
+    open-pull-requests-limit: 8
+    reviewers:
+      - "Gihandev"
+    assignees:
+      - "Gihandev"
+    groups:
+      # 🧱 CRA Core (update with caution)
+      cra-core:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "react-scripts"
+      # 🎨 UI Components
+      ui:
+        patterns:
+          - "flowbite"
+          - "flowbite-react"
+          - "react-paginate"
+      # 🧪 Testing & Metrics
+      testing:
+        patterns:
+          - "@testing-library/*"
+          - "web-vitals"
+      # 🎨 Styling
+      styling:
+        patterns:
+          - "tailwindcss"
+          - "postcss"
+          - "autoprefixer"
+
+  # GitHub Actions (for future workflows)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
